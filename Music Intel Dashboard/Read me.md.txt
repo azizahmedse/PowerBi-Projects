@@ -1,0 +1,65 @@
+🎶 Music Streaming Analytics Dashboard
+This Power BI dashboard provides in-depth analysis of music streaming performance, offering actionable insights into artist popularity, streaming trends, and audience engagement. With sleek visuals and dynamic filters, it enables artists, music managers, and record labels to make informed decisions backed by real data.
+
+🔍 Key Insights
+Artist Analyzed: Sleepy Hallow
+
+Total Streams: 625M
+
+Tracks Analyzed: 1
+
+Average Streams per Track: 625M
+
+📊 Visual Components
+Streams by Release Date
+Shows stream activity over time to identify peak listening periods.
+
+Number of Tracks Released per Month
+Bar chart highlights how many tracks were released in each month, revealing content strategy.
+
+Top 5 Tracks Panel
+Displays thumbnails and names of the most streamed tracks for quick comparison.
+
+Most Streamed Track Detail Card
+Includes:
+
+Track Name: 2055
+
+Release Date: April 2021
+
+Total Streams: 624.5M
+
+Energy %, Speechiness, Liveness, Danceability scores
+
+🎛️ Filters and Interactivity
+Track Selector
+
+Date Range Picker
+
+Artist Dropdown
+
+These controls allow users to slice the dashboard by time, artist, or individual track for targeted insights.
+
+🛠️ Tools Used
+Power BI – Visualization & data modeling
+
+DAX – To calculate total/average streams, dynamic KPIs
+
+Streaming Metadata Dataset – Includes stream counts, audio features, and release dates
+
+🎯 Target Users
+Independent and signed music artists
+
+Record labels for performance tracking
+
+Marketing teams to understand release impact and audience response
+
+📈 Business Impact
+Identify most successful release periods
+
+Track song popularity and stream growth
+
+Improve content release strategy
+
+Optimize marketing based on data-backed performance
+

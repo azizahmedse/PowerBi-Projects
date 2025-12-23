@@ -1,0 +1,43 @@
+{
+  "name": "Custom",
+  "id": "auto-1742525105424",
+  "visualStyles": {
+    "card": {
+      "horAlignment": "left",
+      "alignment": "top",
+      "paddingLeft": 20
+    },
+    "dataLabel": {
+      "aggregate": "sum",
+      "precision": 2,
+      "fontFamily": "Roboto,arial,sans-serif",
+      "variancePosition": "bottom",
+      "varianceFontSize": 30
+    },
+    "categoryLabel": {
+      "type": "raw_measure"
+    },
+    "trendLine": {
+      "weight": 3,
+      "pointsWeight": 2,
+      "fill": {
+        "solid": {
+          "color": "#F2F2F2"
+        }
+      },
+      "showAllPoints": true,
+      "hiFill": {
+        "solid": {
+          "color": "#F2F2F2"
+        }
+      },
+      "areaShow": true,
+      "areaFill": {
+        "solid": {
+          "color": "#F2F2F2"
+        }
+      },
+      "areaTransparency": 100
+    }
+  }
+}
